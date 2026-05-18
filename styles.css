@@ -1,0 +1,38 @@
+/* Box Select Format Plugin — Additional Styles */
+
+/* Active modifier key hint overlay */
+body.bsf-modifier-active .CodeMirror {
+  outline: 2px solid rgba(100, 180, 255, 0.6) !important;
+  outline-offset: -2px;
+  border-radius: 4px;
+  transition: outline-color 0.15s;
+}
+
+/* Box selection highlight */
+.CodeMirror-selection,
+.cm-selectionBackground {
+  background: rgba(80, 160, 255, 0.2) !important;
+}
+
+/* Multi-cursor caret (box select lines) */
+.cm-cursor {
+  border-left-color: #4a9eff !important;
+}
+
+/* Hint badge when modifier is active */
+.bsf-active-badge {
+  position: fixed;
+  bottom: 28px;
+  right: 24px;
+  background: rgba(30, 30, 50, 0.92);
+  color: #7dd3fc;
+  border: 1px solid rgba(125, 211, 252, 0.3);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-family: inherit;
+  pointer-events: none;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: opacity 0.2s;
+}

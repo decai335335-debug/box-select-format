@@ -1,0 +1,13 @@
+{
+	"id": "box-format",
+	"name": "Box Select Format",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "按住 Alt+Shift + 鼠标框选文字，一键对多行同时应用格式（加粗、高亮等）。支持 Ctrl+点击多光标、右键菜单、左侧按钮。",
+	"author": "Custom",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": true,
+	"main": "main.js",
+	"_supportedMdFormats": ["markdown"]
+}
